@@ -144,11 +144,7 @@ export default function TouristDashboard() {
                 </div>
               </div>
               <div className="flex items-center space-x-4">
-                <LanguageSelector
-                  currentLanguage={language}
-                  onLanguageChange={changeLanguage}
-                  className="hidden md:flex"
-                />
+                <LanguageSelector className="hidden md:flex" />
                 <Button variant="outline" onClick={() => (window.location.href = "/")}>
                   <Home className="w-4 h-4 mr-2" />
                   {t("logout")}
